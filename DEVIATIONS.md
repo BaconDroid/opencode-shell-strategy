@@ -8,7 +8,7 @@ for word: if a diff shows something else, it is a mistake, not an edit.
 
 The file is loaded by every session through `instructions[]` in `opencode.json`,
 so its size is paid on every request rather than once. Measured on the live
-prompt: **6,360 B -> 4,307 B (-2,053 B, ~-513 tokens, 32%)**.
+prompt: **6,360 B -> 4,255 B (-2,105 B, ~-526 tokens, 33%)**.
 
 ## Removed entirely, no rule lost
 
@@ -113,8 +113,8 @@ read this fork as the source of that gap.
 | | Bytes | ~tokens |
 |---|---:|---:|
 | upstream `shell_strategy.md` | 6,360 | 1,590 |
-| this fork | 4,307 | 1,077 |
-| **delta** | **-2,053** | **-513** |
+| this fork | 4,255 | 1,064 |
+| **delta** | **-2,105** | **-526** |
 
 Sections unchanged byte for byte: **section 1, Core rules** (689 B, all five
 rules).

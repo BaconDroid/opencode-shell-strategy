@@ -6,7 +6,7 @@ OpenCode's shell is non-interactive: it has no TTY/PTY, so commands that wait fo
 
 The rules are written for OpenCode and apply to any comparable headless agent host.
 
-> **This is a fork** of [JRedeker/opencode-shell-strategy](https://github.com/JRedeker/opencode-shell-strategy), trimmed for per-session instruction cost: the file is loaded through `instructions[]` on every request, so 6,360 B became 4,307 B. No normative rule was removed. [DEVIATIONS.md](DEVIATIONS.md) lists every difference.
+> **This is a fork** of [JRedeker/opencode-shell-strategy](https://github.com/JRedeker/opencode-shell-strategy), trimmed for per-session instruction cost: the file is loaded through `instructions[]` on every request, so 6,360 B became 4,255 B. No normative rule was removed. [DEVIATIONS.md](DEVIATIONS.md) lists every difference.
 
 ## Installation
 
