@@ -1,6 +1,6 @@
 # Shell non-interactive strategy
 
-**Context:** OpenCode's shell is non-interactive: no TTY/PTY, so a command that waits for input, launches a pager, or opens an editor hangs until timeout. These rules apply to any comparable headless shell.
+**Context:** OpenCode's shell is non-interactive: no TTY/PTY, so a command that waits for input, launches a pager, or opens an editor hangs until timeout.
 
 ## 1. Core rules
 
