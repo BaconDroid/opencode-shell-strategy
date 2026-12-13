@@ -1,3 +1,7 @@
 node_modules
 .DS_Store
 *.log
+
+# PR-Agent local-only files - never commit, never PR upstream
+.pr_agent.toml
+.github/workflows/pr-agent.yml
